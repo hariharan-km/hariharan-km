@@ -16,7 +16,7 @@
   
 <img align="right" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif" alt="Coding Gif" width="350" height="300" />
 
-### 💻 Founder & CEO @ `BugCab Technologies`
+### 💻 Founding Developer & Security Resercher @ `BugCab Technologies`
 
 ### 💻`Web Development Lead @ GeeksForGeeks '2024`
 
